@@ -325,6 +325,8 @@ comet #(
 Publications
 ==============================
 
+* Keisuke Takano, Akira Uejima, Yasushi Inoguchi,
+  "COMET: A Lightweight Rate-Portable Ethernet Remote-Memory Engine for Heterogeneous FPGA Systems", December 2026. Proc. of 19th IEEE International Symposium on Embedded Multicore/Manycore SoCs (MCSoC-2026), pp.xx-xx.
 * Keisuke Takano,
   "RDMA and PR mechanism for Middle Scale FPGA clusters",
   Janualy 2026. IEICE Conferences Archives, In: Technical Committee on Reconfigurable Systems (RECONF) in 2026/1.
@@ -349,7 +351,7 @@ Comming soon.
 Revison History
 ==============================
 
-You can find the releases in https://github.com/merbaum7/COMET 
+You can find the releases in https://github.com/merbaum7/COMET  
 - 0.99.0 (May.15, 2026): The initial release.  
 - 0.99.1 (May.18, 2026): The initial implement of Internal port disable version.  
 - 0.99.2 (May.20, 2026): Valid Input instruction port (From FPGA Logic).  
@@ -363,3 +365,5 @@ You can find the releases in https://github.com/merbaum7/COMET
 - 0.99.9 (Sep.03, 2026): Fixed AXI2send able to continuous instruction execution.  
 - 0.99.10 (Sep.04, 2026): Fixed MII Mode(100M) sequence.  
 - 0.99.11 (Sep.05, 2026): Fixed XGMII Mode sequence and little refactoring.  
+- 0.99.11 (Nov.10, 2026): Add Accepted Conference Information.  
+- 0.99.11 (Dec.23, 2026): Update submodule and Conference Information.  
